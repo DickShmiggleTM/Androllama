@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Androllama</string>
+    <string name="ollama_url_hint">http://localhost:11434</string>
+    <string name="no_model_selected">No model selected</string>
+    <string name="connection_error">Cannot connect to Ollama. Is Termux running?</string>
+    <string name="chat_hint">Message</string>
+    <string name="send">Send</string>
+    <string name="stop">Stop</string>
+    <string name="new_chat">New Chat</string>
+    <string name="models">Models</string>
+    <string name="tools">Tools</string>
+    <string name="rag">RAG</string>
+    <string name="settings">Settings</string>
+    <string name="logs">Logs</string>
+</resources>
